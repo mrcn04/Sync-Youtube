@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Watch YouTube together with shared controls and live chat",
-  "author": "\u00d6m\u00fcrcan Cengiz",
+  "author": "Ömürcan Cengiz",
   "license": "ISC",
   "engines": {
     "node": ">=20.19.0"
@@ -35,5 +35,8 @@
     "@types/express": "5.0.6",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
